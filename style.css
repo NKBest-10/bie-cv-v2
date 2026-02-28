@@ -1,0 +1,255 @@
+:root {
+    --primary-color: #1a202c;
+    --secondary-color: #4a5568;
+    --accent-color: #2b6cb0;
+    --bg-color: #f7fafc;
+    --white: #ffffff;
+    --border-color: #e2e8f0;
+    --shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Kanit', sans-serif;
+    background-color: var(--bg-color);
+    color: var(--primary-color);
+    line-height: 1.6;
+    padding: 2rem;
+}
+
+.cv-container {
+    max-width: 1000px;
+    margin: 0 auto;
+    background-color: var(--white);
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+    display: flex;
+    overflow: hidden;
+    min-height: A800px;
+}
+
+/* Sidebar Styling */
+.sidebar {
+    width: 35%;
+    background-color: #f8fafc;
+    border-right: 1px solid var(--border-color);
+    padding: 3rem 2rem;
+}
+
+.profile-img-container {
+    width: 180px;
+    height: 180px;
+    margin: 0 auto 2rem;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 4px solid var(--white);
+    box-shadow: var(--shadow);
+}
+
+.profile-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.name {
+    font-size: 2.2rem;
+    font-weight: 700;
+    color: var(--primary-color);
+    line-height: 1.2;
+    margin-bottom: 0.5rem;
+    text-align: center;
+}
+
+.title {
+    font-size: 1.1rem;
+    color: var(--accent-color);
+    font-weight: 500;
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.contact-info {
+    margin-bottom: 2.5rem;
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    font-size: 0.95rem;
+    color: var(--secondary-color);
+    margin-bottom: 0.8rem;
+}
+
+.contact-item i {
+    width: 18px;
+    height: 18px;
+    color: var(--accent-color);
+}
+
+.section-title {
+    font-size: 1.25rem;
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid var(--border-color);
+}
+
+.education {
+    margin-bottom: 2.5rem;
+}
+
+.edu-item {
+    margin-bottom: 1rem;
+}
+
+.edu-degree {
+    font-weight: 600;
+    color: var(--primary-color);
+    font-size: 0.95rem;
+}
+
+.edu-school {
+    color: var(--secondary-color);
+    font-size: 0.85rem;
+}
+
+.skills-list {
+    list-style: none;
+}
+
+.skills-list li {
+    background: var(--white);
+    border: 1px solid var(--border-color);
+    padding: 0.5rem 0.8rem;
+    border-radius: 6px;
+    margin-bottom: 0.5rem;
+    font-size: 0.9rem;
+    color: var(--secondary-color);
+}
+
+/* Main Content Styling */
+.content {
+    width: 65%;
+    padding: 3rem 3.5rem;
+}
+
+.mb-5 {
+    margin-bottom: 2.5rem;
+}
+
+.main-title {
+    font-size: 1.8rem;
+    color: var(--primary-color);
+    margin-bottom: 1.5rem;
+    position: relative;
+    padding-bottom: 0.5rem;
+}
+
+.main-title::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 60px;
+    height: 4px;
+    background-color: var(--accent-color);
+    border-radius: 2px;
+}
+
+.profile-text {
+    color: var(--secondary-color);
+    text-align: justify;
+}
+
+/* Timeline */
+.timeline {
+    position: relative;
+}
+
+.timeline::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 2px;
+    background-color: var(--border-color);
+}
+
+.timeline-item {
+    position: relative;
+    padding-left: 2rem;
+    margin-bottom: 2rem;
+}
+
+.timeline-item::before {
+    content: '';
+    position: absolute;
+    left: -5px;
+    top: 6px;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background-color: var(--white);
+    border: 2px solid var(--accent-color);
+}
+
+.timeline-date {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--accent-color);
+    margin-bottom: 0.3rem;
+}
+
+.timeline-content h4 {
+    font-size: 1.15rem;
+    color: var(--primary-color);
+    margin-bottom: 0.2rem;
+}
+
+.org {
+    font-size: 0.95rem;
+    color: var(--secondary-color);
+    font-style: italic;
+    margin-bottom: 0.8rem;
+}
+
+.timeline-content ul {
+    padding-left: 1.2rem;
+    color: var(--secondary-color);
+    font-size: 0.95rem;
+}
+
+.timeline-content ul li {
+    margin-bottom: 0.4rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    body {
+        padding: 1rem;
+    }
+
+    .cv-container {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        border-right: none;
+        border-bottom: 1px solid var(--border-color);
+        padding: 2rem;
+    }
+
+    .content {
+        width: 100%;
+        padding: 2rem;
+    }
+}
